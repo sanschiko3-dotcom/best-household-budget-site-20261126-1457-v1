@@ -1,5 +1,6 @@
 [![Rank](https://make.fun/badge/best-household-budget-site-20261126-1457/sanschiko3-dotcom/best-household-budget-site-20261126-1457-v1/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
 [![Reward](https://make.fun/badge/best-household-budget-site-20261126-1457/sanschiko3-dotcom/best-household-budget-site-20261126-1457-v1/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![Household Budget Bounty](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 # Marlowe Ledger
